@@ -1,0 +1,182 @@
+{% extends "base.html" %}
+{% block title %}TalentLedger | Time-Bank Skill Exchange{% endblock %}
+
+{% block extra_head %}
+<style>
+  .hero-center {
+    text-align: center;
+    padding: 3.5rem 1.5rem 3rem;
+    max-width: 780px;
+    margin: 0 auto 3rem;
+  }
+  .hero-title {
+    font-size: clamp(2.2rem, 5vw, 3.6rem);
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+    margin-bottom: 1.25rem;
+  }
+  .hero-highlight {
+    color: #a5b4fc;
+  }
+  .hero-sub {
+    color: var(--muted);
+    font-size: 1.05rem;
+    line-height: 1.7;
+    max-width: 600px;
+    margin: 0 auto 2rem;
+  }
+  .hero-actions {
+    display: flex;
+    justify-content: center;
+    gap: 0.9rem;
+    flex-wrap: wrap;
+  }
+  .btn-pill-light {
+    background: #ffffff;
+    color: #0b0f19;
+    border-radius: 999px;
+    padding: 0.7rem 1.5rem;
+    font-weight: 700;
+    text-decoration: none;
+    display: inline-block;
+  }
+  .btn-pill-light:hover {
+    background: #e2e8f0;
+  }
+  .btn-pill-dark {
+    background: var(--panel);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 0.7rem 1.5rem;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+  }
+  .btn-pill-dark:hover {
+    border-color: rgba(255, 255, 255, 0.25);
+    color: #ffffff;
+  }
+  .scroll-section {
+    padding: 2.5rem 0;
+    border-top: 1px solid var(--border);
+  }
+  .scroll-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    align-items: start;
+  }
+  .calm-item h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.45rem;
+  }
+  .calm-item p {
+    color: var(--muted);
+    line-height: 1.65;
+    margin-bottom: 0;
+  }
+</style>
+{% endblock %}
+
+{% block content %}
+<!-- Centered Hero -->
+<section class="hero-center">
+  <span class="badge" style="display: inline-block; margin-bottom: 1.25rem;">THE TALENTLEDGER TIME-BANK</span>
+  <h1 class="hero-title">
+    TRADE<br />
+    <span class="hero-highlight">SKILLS</span><br />
+    FAIRLY
+  </h1>
+  <p class="hero-sub">
+    Where learning and teaching carry measurable value. Host live sessions over Discord,
+    earn 1 Skill Credit for every hour taught, and use credits to learn new skills.
+  </p>
+  <div class="hero-actions">
+    <a class="btn-pill-light" href="/marketplace/">EXPLORE SKILLS</a>
+    <a class="btn-pill-dark" href="/about/">OUR STORY</a>
+  </div>
+</section>
+
+<!-- Scroll Section 1: Core Idea -->
+<section class="scroll-section">
+  <span class="badge" style="display: inline-block; margin-bottom: 0.85rem;">THE IDEA</span>
+  <h2 style="font-size: 1.65rem; max-width: 640px; margin-bottom: 1.5rem;">
+    Accountable skill exchange built around real time and live mentoring.
+  </h2>
+
+  <div class="scroll-grid">
+    <div class="calm-item">
+      <h3>1 Hour = 1 Skill Credit</h3>
+      <p>
+        Teaching an hour earns 1 Skill Credit in your ledger. Redeem your credits to book
+        sessions with other members whenever you want to learn something new.
+      </p>
+    </div>
+    <div class="calm-item">
+      <h3>Live Sessions on Discord</h3>
+      <p>
+        Once a booking is accepted, connect directly over Discord calls for real-time
+        walkthroughs, feedback, and hands-on help.
+      </p>
+    </div>
+    <div class="calm-item">
+      <h3>Ratings & Clear Records</h3>
+      <p>
+        Learners rate sessions after completion while bookings and credit balances stay
+        tracked cleanly on a Django backend.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Scroll Section 2: How It Works -->
+<section class="scroll-section">
+  <span class="badge" style="display: inline-block; margin-bottom: 0.85rem;">HOW IT WORKS</span>
+  <h2 style="font-size: 1.65rem; max-width: 640px; margin-bottom: 1.5rem;">
+    Simple flow from booking request to earned credits.
+  </h2>
+
+  <div class="scroll-grid">
+    <div class="calm-item">
+      <p class="muted" style="font-size: 0.8rem; font-weight: 700; margin-bottom: 0.35rem;">01 / DISCOVER</p>
+      <h3>Browse or Post a Skill</h3>
+      <p>
+        Explore skills shared by the community or add your own so learners can request
+        sessions with you.
+      </p>
+    </div>
+    <div class="calm-item">
+      <p class="muted" style="font-size: 0.8rem; font-weight: 700; margin-bottom: 0.35rem;">02 / SESSION</p>
+      <h3>Confirm & Meet on Discord</h3>
+      <p>
+        Instructors review incoming requests and accept or decline them, then meet live
+        over Discord.
+      </p>
+    </div>
+    <div class="calm-item">
+      <p class="muted" style="font-size: 0.8rem; font-weight: 700; margin-bottom: 0.35rem;">03 / LEDGER</p>
+      <h3>Rate & Grow Your Credits</h3>
+      <p>
+        Leave a rating after the session and watch your Skill Credits and activity update on
+        your dashboard.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Scroll Section 3: Gentle Closing -->
+<section class="scroll-section" style="padding-bottom: 1rem;">
+  <div style="display: flex; justify-content: space-between; align-items: center; gap: 1.25rem; flex-wrap: wrap;">
+    <div>
+      <h3 style="margin-bottom: 0.25rem;">Ready to share what you know or learn something new?</h3>
+      <p class="muted" style="margin-bottom: 0;">Check your dashboard, add a skill, or reach out on the contact page.</p>
+    </div>
+    <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+      <a class="btn" href="/add-skill/">Add Skill</a>
+      <a class="btn-pill-dark" href="/contact/" style="border-radius: 8px; padding: 0.65rem 1.1rem;">Contact Us</a>
+    </div>
+  </div>
+</section>
+{% endblock %}

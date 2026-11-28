@@ -141,6 +141,7 @@ LOGOUT_REDIRECT_URL = '/'
 
 CSRF_TRUSTED_ORIGINS = [
     'https://talentledgerproject.onrender.com',
+    'https://talentledger-frontend.vercel.app'
 ]
 CORS_ALLOW_ALL_ORIGINS = True
 SESSION_COOKIE_SAMESITE = 'Lax'
